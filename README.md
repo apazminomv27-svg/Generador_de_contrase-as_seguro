@@ -1,1 +1,1 @@
-# Generador_de_contrase-as_seguro
+# Generador_de_ccontraseñas_seguro
